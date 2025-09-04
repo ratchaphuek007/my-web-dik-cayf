@@ -1,0 +1,31 @@
+body{
+    /* ปรับแต่งฟอนต์หน้าเว็บ */
+    font-family: 'kanit', Times, serif;
+    /* backround-color สีพื้นหลัง */
+    background-color: aliceblue;
+    color: black;
+}
+.brand-logo {
+    border: 1px solid #5e5c5c;
+    padding: 10px;
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    /* ความสูง */
+    height: 80px;
+    
+    /* วิบวับตอนกด */
+    transition: transform 0.3s;
+}
+.brand-logo:hover{
+    /* เลือกสีกรอบเวลากด */
+    border-color: blue;
+    transform: scale(1.05);
+}
+.brand-logo img{
+    /* กำหนดรูป */
+    max-height: 60%;
+    max-width: 100%;
+}
